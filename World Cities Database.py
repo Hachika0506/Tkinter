@@ -56,4 +56,3 @@ except Exception as e:
     print("Rejected:", e)
     print("City_Name is UNIQUE - 'TOKYO is alredy in the table.')
 
-          
