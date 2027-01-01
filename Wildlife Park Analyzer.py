@@ -3,11 +3,6 @@
 # Activity: Wildlife Park Records Analyzer
 # ============================================================
 
-# ---- PART 1: Build the Database ----
-# This database stores information about animals in a wildlife park.
-# It has three tables: Animal, Keeper, and Animal_Keeper.
-# We will use SQL to sort, count, total, average, and group
-# the data in different ways.
 
 import sqlite3
 import pandas as pd
